@@ -1,0 +1,2 @@
+# sqa-repositery
+sqa
